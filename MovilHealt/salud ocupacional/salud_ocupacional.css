@@ -1,0 +1,531 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+    margin-top: 70px;
+    font-size: 18px;
+    background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc), url("../imagenes/salud\ ocupacional/fondo-servicio4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    }
+
+.navbar {
+  background: linear-gradient(to right, #eeeeee 10%, #f9f9f9 40%);
+  background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc), url("../imagenes/navbar-background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-size: 16px; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+  }
+
+.navbar-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.logo {
+  height: 55px;
+  width: auto;
+  position: absolute;
+  left: 0;
+  margin-left: 10px;
+}
+
+.menu-principal {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin-left:95px ;
+  padding: 0;
+}
+
+.menu-principal li a {
+  text-decoration: none;
+  color: #386ff9;
+  padding: 7px 12px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+}
+
+.menu-principal li a:hover,
+.menu-principal li a:focus {
+  background-color: #fa4b45;
+  color: white;
+}
+
+.menu-principal li a.activo {
+  background-color: #fa4b45;
+  color: white;
+}
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #386ff9;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1100;
+}
+.principal {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  background-image: url("../imagenes/salud\ ocupacional/salud-ocupacional-principal.jpg");
+  background-size: cover;
+  background-position: center;
+  font-family: sans-serif;
+  line-height: 1.2;
+}
+
+.overlay-negro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 20, 81, 0.4);
+  z-index: 1;
+}
+
+.principal h1,
+.principal h2 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  z-index: 2;
+  text-align: center;
+}
+
+.principal h1 {
+  top: 20%;
+  font-size: 5rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.principal h2 {
+  top: 38%;
+  font-size: 1.5rem; 
+  max-width: 90%;
+  padding: 0 20px;
+}
+
+.servicios-contenido {
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.servicios-contenido h1 {
+  font-size: 2.4rem;
+  color: #386ff9;
+  margin-bottom: 15px;
+}
+
+.servicios-contenido h2, .beneficios-contenido h2 {
+  font-size: 1.2rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.servicio-item {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 5px solid #386ff9;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.08);
+}
+
+
+@media (max-width: 768px) {
+  .principal h1 {
+    font-size: 2.8rem;
+    top: 10%;
+  }
+
+  .principal h2 {
+    font-size: 1.2rem;
+    top: 30%;
+  }
+
+  .servicios-contenido h1 {
+    font-size: 1.8rem;
+  }
+
+  .servicios-contenido h2 {
+    font-size: 1rem;
+  }
+
+  .servicios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .servicio-item {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .principal h1 {
+    font-size: 2.5rem;
+    top: 5%;
+  }
+
+  .principal h2 {
+    font-size: 1rem;
+    top: 25%;
+  }
+
+  .servicios-contenido h1 {
+    font-size: 1.6rem;
+  }
+
+  .servicios-contenido h2 {
+    font-size: 0.9rem;
+  }
+
+  .servicios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .servicio-item {
+    padding: 8px;
+  }
+}
+
+#evaluacion-medica {
+    background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc), url('../imagenes/salud\ ocupacional/fondo-servicio1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#examenes-pre-post {
+    background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc),url('../imagenes/salud\ ocupacional/fondo-servicio2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#medicina-preventiva {
+    background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc),url('../imagenes/salud\ ocupacional/fondo-servicio3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#psicologia-laboral {
+   background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc),url('../imagenes/salud\ ocupacional/fondo-servicio4.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#sst {
+    background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc),url('../imagenes/navbar-background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.servicio-item:hover {
+  transform: translateY(-8px);
+  border-top-color: #fa4b45;
+  box-shadow: 0 15px 30px rgb(0 0 0 / 0.15);
+}
+.servicio-item h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color:#386ff9;
+}
+
+.servicio-item p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+.servicio-item:hover h3{
+  color:#fa4b45;
+}
+
+
+.btn-vermas {
+  text-decoration: none;
+  color: #386ff9;
+  font-size: 1.2rem;
+  display: inline-block;
+  border: 2px solid #386ff9;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-vermas:hover {
+  background-color: #386ff9;
+  color: white;
+}
+
+
+
+.beneficios-contenido {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.beneficios-contenido h1 {
+  font-size: 2.5rem;
+  color: #fa4b45;
+  margin-bottom: 10px;
+}
+
+.beneficios-contenido h2 {
+  font-size: 1.2rem;
+  color: #777;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.beneficios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.beneficio-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ff807c;
+  transition: all 0.3s ease;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.beneficio-card i {
+  font-size: 1.5rem;
+  color: #fa4b45;
+  min-width: 24px;
+}
+
+.beneficio-card:hover {
+  background-color: #4c70ff;
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+.beneficio-card:hover i {
+  color: #fff;
+}
+
+.faq {
+  text-align: center;
+margin: 60px auto;
+  
+}
+.faq h1{
+  color: #4d71fd;
+  margin-bottom:20px
+}
+
+.faq-item {
+  background: #fff;
+  padding: 30px;
+  border-left: 6px solid #386ff9;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.faq-item h3 {
+  color: #4d71fd;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.faq-item p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.whatsapp-flotante {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px; 
+    right: 20px;  
+    z-index: 100;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.whatsapp-flotante:hover {
+    transform: scale(1.1);
+}
+.whatsapp-flotante img {
+    width: 100%;
+    height: 100%;
+}
+.carrusel-contenedor {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background-color: white;
+}
+
+.carrusel-empresas {
+  display: flex;
+  animation: movercarrusel 20s linear infinite;
+}
+
+.carrusel-empresas img {
+  height: 150px;
+  width: auto;
+  margin-right: 40px; 
+  flex-shrink: 0;
+}
+
+@keyframes movercarrusel {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.footer {
+  background-color: #2c48b7;
+  color: white;
+  padding: 60px 20px 10px;
+  text-align: center;
+  background-image: url("../imagenes/background-footer.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.footer .footer-contenido {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 50px; 
+  margin-bottom: 50px;
+}
+
+.footer h4 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.footer p {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+.redes-sociales a {
+  color: white;
+  margin: 0 12px;
+  font-size: 30px;
+  transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+  color: #f52c54;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+/*responsivo navbar*/
+
+@media (max-width: 768px) {
+  .menu-principal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    width: 80%;
+    max-width: 300px;
+    background: #f9f9f9e6;
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+    margin: 0;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    z-index: 1001;
+  }
+
+  .menu-principal.active {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu-principal li a {
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 10px;
+  }
+
+  .logo {
+    position: relative;
+    height: 50px;
+  }
+}

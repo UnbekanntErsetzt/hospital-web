@@ -1,0 +1,534 @@
+/*Reset general y ajustes básicos*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin-top: 70px;
+  font-size: 18px;
+  background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc), url("imagenes/salud ocupacional/fondo-servicio4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(to right, #eeeeee 10%, #f9f9f9 40%);
+  background-image: linear-gradient(to bottom, #ffffffb3, #f0f0ffcc), url("imagenes/navbar-background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-size: 16px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+.navbar-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.logo {
+  height: 55px;
+  width: auto;
+  position: absolute;
+  left: 0;
+  margin-left: 10px;
+}
+
+.menu-principal {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin-left: 95px;
+  padding: 0;
+}
+
+.menu-principal li a {
+  text-decoration: none;
+  color: #386ff9;
+  padding: 7px 12px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+}
+
+.menu-principal li a:hover,
+.menu-principal li a:focus,
+.menu-principal li a.activo {
+  background-color: #fa4b45;
+  color: white;
+}
+
+/*Botón hamburguesa para pantallas pequeñas*/
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #386ff9;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1100;
+}
+
+/* NAVBAR RESPONSIVO */
+@media (max-width: 768px) {
+  .menu-principal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    width: 80%;
+    max-width: 300px;
+    background: #f9f9f9e6;
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    z-index: 1001;
+  }
+
+  .menu-principal.active {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu-principal li a {
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 10px;
+  }
+
+  .logo {
+    position: relative;
+    height: 50px;
+  }
+}
+/* HERO PRINCIPAL */
+.principal {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background-image: url("imagenes/index/principal-index.png");
+  background-size: cover;
+  background-position: 50% 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.overlay-negro {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(3, 14, 57, 0.4);
+  z-index: 1;
+}
+
+.contenido-hero {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+}
+
+.titulo {
+  height: 190px;
+  width: auto;
+  max-width: 90vw;
+  object-fit: contain;
+}
+
+.texto2 {
+  font-size: 2rem;
+  color: white;
+  max-width: 800px;
+  padding: 0 20px;
+  white-space: normal;
+}
+
+/*Ajustes para celulares*/
+@media (max-width: 768px) {
+  .titulo {
+    height: 100px;
+  }
+
+  .texto2 {
+    font-size: 1.3rem;
+  }
+}
+
+/* SECCIONES DE TEXTO */
+.seccion-descripcion {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  border-radius: 20px;
+  padding: 60px 30px;
+  margin: 60px auto;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.seccion {
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cuadro-quien-somos {
+  background-color: #386ff9;
+  width: 50%;
+  height: 50%;
+}
+
+.seccion h2, .seccion-descripcion h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #386ff9;
+}
+
+.seccion p, .seccion-descripcion p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #171a24;
+}
+
+/* SERVICIOS */
+.servicios-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  background-color: white;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  border-radius: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 30px;
+}
+
+.item-servicio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+/*Variante con imagen al otro lado*/
+.item-servicio.invertido {
+  flex-direction: row-reverse; 
+}
+
+.item-icono img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.item-texto {
+  max-width: 600px;
+}
+
+.item-texto h3 {
+  color: #386ff9;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.item-texto p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #171a24;
+}
+
+/* CARRUSEL DE CLIENTES */
+.testimonios {
+  background-color: #fdfdfd;
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 80px;
+  overflow: hidden;
+  position: relative;
+}
+
+.testimonios h2 {
+  font-size: 2.2rem;
+  color: #fa4b45;
+  margin-bottom: 50px;
+}
+
+.carrusel-testimonios {
+  display: flex;
+  gap: 40px;
+  animation: deslizar 40s linear infinite;
+  width: max-content;
+}
+
+.testimonio {
+  background-color: white;
+  border-radius: 20px;
+  padding: 30px;
+  min-width: 300px;
+  max-width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.testimonio .comillas {
+  font-size: 2rem;
+  color: #386ff9;
+  margin-bottom: 15px;
+}
+
+.testimonio .texto {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.testimonio .cliente {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fa4b45;
+}
+
+.testimonio .detalle {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/*Animación del carrusel*/
+@keyframes deslizar {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+/* SERVICIOS INDIVIDUALES */
+.seccion-servicios {
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.seccion-servicios h2 {
+  font-size: 2.2rem;
+  color: #386ff9;
+  margin-bottom: 50px;
+}
+
+.bloque-servicio {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px 40px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  margin: 20px auto;
+  max-width: 900px;
+  gap: 30px;
+  transition: transform 0.3s ease;
+}
+
+.bloque-servicio:hover {
+  transform: translateY(-5px);
+}
+
+.bloque-servicio.fondo-claro {
+  background-color: #fefefe;
+}
+
+.icono-servicio img {
+  width: 100px;
+  height: auto;
+}
+
+.contenido-servicio {
+  text-align: left;
+}
+
+.contenido-servicio h3 {
+  font-size: 1.5rem;
+  color: #386ff9;
+  margin-bottom: 10px;
+}
+
+.contenido-servicio p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/*  */
+.contactanos {
+  background: linear-gradient(to right, #386ff9, #fa4b45);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contactanos h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contactanos p {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.boton-cta {
+  background-color: white;
+  color: #061d79;
+  padding: 10px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.boton-cta:hover {
+  background-color: #e2e6f9;
+}
+
+/* WHATSAPP FLOTANTE */
+.whatsapp-flotante {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-flotante:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-flotante img {
+  width: 100%;
+  height: 100%;
+}
+
+/* CARRUSEL DE EMPRESAS */
+.carrusel-contenedor {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background-color: white;
+}
+
+.carrusel-empresas {
+  display: flex;
+  animation: movercarrusel 20s linear infinite;
+}
+
+.carrusel-empresas img {
+  height: 150px;
+  width: auto;
+  margin-right: 40px;
+  flex-shrink: 0;
+}
+
+@keyframes movercarrusel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* FOOTER */
+.footer {
+  background-color: #2c48b7;
+  color: white;
+  padding: 60px 20px 10px;
+  text-align: center;
+  background-image: url("imagenes/background-footer.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.footer .footer-contenido {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 50px;
+  margin-bottom: 50px;
+}
+
+.footer h4 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.footer p {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+.redes-sociales a {
+  color: white;
+  margin: 0 12px;
+  font-size: 30px;
+  transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+  color: #f52c54;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+
+
